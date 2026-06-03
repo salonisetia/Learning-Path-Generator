@@ -1,0 +1,6 @@
+# Secret Environment Variables
+.env
+
+# Python dependencies and cache
+__pycache__/
+venv/
